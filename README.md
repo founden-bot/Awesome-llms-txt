@@ -101,6 +101,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [bestax.io (full)](https://bestax.io/llms-full.txt)
 - [bestax.io](https://bestax.io/llms.txt)
 - [bestdaily.games](https://bestdaily.games/llms.txt)
+- [bestrobotmower.co (full)](https://bestrobotmower.co/llms-full.txt)
+- [bestrobotmower.co](https://bestrobotmower.co/llms.txt)
 - [bika.ai](https://bika.ai/llms.txt)
 - [birkinbagstock.com](https://birkinbagstock.com/llms.txt)
 - [bisresearch.com](https://bisresearch.com/llms.txt)

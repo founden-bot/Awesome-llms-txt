@@ -961,6 +961,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [instrumentledger.com](https://instrumentledger.com/llms.txt)
 - [inter-car.fr](https://inter-car.fr/llms.txt)
 - [intervalcue.com](https://intervalcue.com/llms.txt)
+- [invisiblebraces.co (full)](https://invisiblebraces.co/llms-full.txt)
+- [invisiblebraces.co](https://invisiblebraces.co/llms.txt)
 - [iphonedatamanager.com (full)](https://iphonedatamanager.com/llms-full.txt)
 - [iphonedatamanager.com](https://iphonedatamanager.com/llms.txt)
 - [ipvolt.com](https://ipvolt.com/llms.txt)
